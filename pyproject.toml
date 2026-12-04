@@ -10,7 +10,7 @@ requires = ["setuptools>=68.2,<83", "wheel"]
 
 [project]
 name = "plone.distribution"
-version = "4.0.1.dev0"
+version = "4.0.1"
 description = "Plone distribution support"
 classifiers = [
     "Development Status :: 3 - Alpha",

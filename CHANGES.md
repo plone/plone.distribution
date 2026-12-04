@@ -9,6 +9,15 @@
 
 <!-- towncrier release notes start -->
 
+## 4.0.1 (2026-12-04)
+
+
+### Internal
+
+- Fix test isolation with pytest-plone 1.1: run the site creation API tests on the functional layer, because creating a site commits the transaction.
+  [maurits] #147
+- Move package metadata from `setup.py` to `pyproject.toml` @plone 
+
 ## 4.0.0 (2026-05-16)
 
 
